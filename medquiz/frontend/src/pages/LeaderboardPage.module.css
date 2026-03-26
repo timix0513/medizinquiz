@@ -1,0 +1,200 @@
+.main {
+  flex: 1;
+  padding: 2rem 0 3rem;
+}
+
+.title {
+  font-family: var(--font-display);
+  font-size: 1.6rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 1.5rem;
+}
+
+.tabs {
+  display: flex;
+  gap: 0;
+  margin-bottom: 1.25rem;
+  border-bottom: 1px solid var(--bg-tertiary);
+}
+
+.tab {
+  padding: 0.5rem 1.1rem;
+  background: transparent;
+  border: none;
+  border-bottom: 2px solid transparent;
+  color: var(--text-muted);
+  font-family: var(--font-body);
+  font-size: 0.82rem;
+  font-weight: 400;
+  letter-spacing: 0.04em;
+  margin-bottom: -1px;
+  transition: color 0.15s, border-color 0.15s;
+}
+
+.tab:hover {
+  color: var(--text-primary);
+}
+
+.tab.active {
+  color: var(--text-primary);
+  border-bottom-color: var(--accent-primary);
+}
+
+.dateSelect {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin-bottom: 1rem;
+}
+
+.dateLabel {
+  font-family: var(--font-body);
+  font-size: 0.8rem;
+  font-weight: 300;
+  color: var(--text-muted);
+}
+
+.dateInput {
+  background: var(--bg-secondary);
+  border: 1px solid var(--bg-tertiary);
+  border-radius: var(--radius);
+  color: var(--text-primary);
+  padding: 0.35rem 0.6rem;
+  font-size: 0.82rem;
+  font-family: var(--font-mono);
+  outline: none;
+  transition: border-color 0.15s;
+}
+
+.dateInput:focus {
+  border-color: var(--accent-primary);
+}
+
+.tableCard {
+  padding: 0;
+  overflow: hidden;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.875rem;
+}
+
+.table thead tr {
+  background: var(--bg-tertiary);
+  border-bottom: 1px solid var(--bg-tertiary);
+}
+
+.table th {
+  padding: 0.65rem 0.9rem;
+  text-align: left;
+  font-family: var(--font-body);
+  font-size: 0.68rem;
+  font-weight: 300;
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  color: var(--text-muted);
+}
+
+.table tbody tr {
+  border-bottom: 1px solid var(--bg-tertiary);
+  transition: background 0.1s;
+}
+
+.table tbody tr:nth-child(even) {
+  background: rgba(0,0,0,0.02);
+}
+
+[data-theme="dark"] .table tbody tr:nth-child(even) {
+  background: rgba(255,255,255,0.02);
+}
+
+.table tbody tr:last-child {
+  border-bottom: none;
+}
+
+.table tbody tr:hover {
+  background: var(--option-hover);
+}
+
+.table td {
+  padding: 0.7rem 0.9rem;
+  color: var(--text-primary);
+}
+
+.rank {
+  color: var(--text-muted);
+  width: 2rem;
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+}
+.nick {
+  font-weight: 500;
+  font-family: var(--font-body);
+}
+.date {
+  color: var(--text-muted);
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+}
+.score {
+  font-family: var(--font-mono);
+  font-weight: 500;
+  color: var(--text-primary);
+}
+.time  {
+  font-family: var(--font-mono);
+  color: var(--text-secondary);
+  font-size: 0.82rem;
+}
+.correct {
+  color: var(--text-muted);
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+}
+
+.top1 td { border-left: 3px solid var(--accent-gold); }
+.top2 td:first-child { border-left: 3px solid var(--text-muted); }
+.top3 td:first-child { border-left: 3px solid #9C6B3A; }
+
+.currentUser td {
+  border-left: 3px solid var(--accent-gold) !important;
+}
+
+.empty {
+  padding: 2.5rem;
+  text-align: center;
+  color: var(--text-muted);
+  font-size: 0.88rem;
+  font-family: var(--font-body);
+  font-weight: 300;
+}
+
+.loading {
+  display: flex;
+  justify-content: center;
+  padding: 2rem;
+}
+
+.spinner {
+  width: 24px;
+  height: 24px;
+  border: 2px solid var(--bg-tertiary);
+  border-top-color: var(--accent-primary);
+  border-radius: 50%;
+  animation: spin 0.7s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+.error {
+  padding: 1.5rem;
+  color: var(--accent-secondary);
+  text-align: center;
+  font-size: 0.88rem;
+  font-family: var(--font-body);
+}

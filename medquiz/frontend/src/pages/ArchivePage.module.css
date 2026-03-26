@@ -1,0 +1,136 @@
+.main {
+  flex: 1;
+  padding: 2rem 0 3rem;
+}
+
+.title {
+  font-family: var(--font-display);
+  font-size: 1.6rem;
+  font-weight: 600;
+  margin-bottom: 0.3rem;
+  color: var(--text-primary);
+}
+
+.subtitle {
+  font-family: var(--font-body);
+  font-weight: 300;
+  color: var(--text-secondary);
+  font-size: 0.88rem;
+  margin-bottom: 1.75rem;
+}
+
+.calendar {
+  padding: 1.5rem;
+}
+
+.calHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1.25rem;
+}
+
+.navBtn {
+  padding: 0.3rem 0.7rem;
+  font-size: 1rem;
+  background: none;
+  border: 1px solid var(--bg-tertiary);
+  border-radius: var(--radius);
+  color: var(--text-secondary);
+  cursor: pointer;
+  transition: border-color 0.15s, color 0.15s;
+  font-family: var(--font-body);
+}
+
+.navBtn:hover {
+  border-color: var(--accent-primary);
+  color: var(--accent-primary);
+}
+
+.monthLabel {
+  font-family: var(--font-display);
+  font-size: 1rem;
+  font-weight: 400;
+  color: var(--text-primary);
+}
+
+.dayNames {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 0.3rem;
+  margin-bottom: 0.5rem;
+}
+
+.dayName {
+  text-align: center;
+  font-family: var(--font-body);
+  font-size: 0.68rem;
+  font-weight: 300;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--text-muted);
+  padding: 0.25rem 0;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 0.3rem;
+}
+
+.empty {
+  aspect-ratio: 1;
+}
+
+.day {
+  aspect-ratio: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius);
+  font-family: var(--font-body);
+  font-size: 0.88rem;
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--text-muted);
+  position: relative;
+  transition: background 0.15s, border-color 0.15s, color 0.15s;
+  cursor: default;
+}
+
+.available {
+  color: var(--text-primary);
+  border-color: var(--bg-tertiary);
+  background: var(--bg-secondary);
+  cursor: pointer;
+}
+
+.available:hover {
+  border-color: var(--accent-primary);
+  background: var(--option-hover);
+}
+
+.future {
+  color: var(--bg-tertiary);
+  cursor: not-allowed;
+}
+
+.today {
+  border-color: var(--accent-primary) !important;
+  color: var(--accent-primary) !important;
+  font-weight: 500;
+}
+
+.todayDot {
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: var(--accent-primary);
+  position: absolute;
+  bottom: 4px;
+}
+
+@media (max-width: 380px) {
+  .day { font-size: 0.76rem; }
+}

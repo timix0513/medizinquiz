@@ -1,0 +1,90 @@
+.card {
+  width: 100%;
+}
+
+.prompt {
+  font-family: var(--font-body);
+  font-size: 0.72rem;
+  font-weight: 300;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  margin-bottom: 0.6rem;
+}
+
+.prompt em {
+  color: var(--text-secondary);
+  font-style: italic;
+}
+
+.muscleName {
+  font-family: var(--font-display);
+  font-size: clamp(1.5rem, 3vw, 2.2rem);
+  font-style: italic;
+  font-weight: 400;
+  color: var(--text-primary);
+  margin-bottom: 1.75rem;
+  line-height: 1.25;
+}
+
+.options {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.option {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.85rem;
+  padding: 0.85rem 1rem;
+  background: var(--option-idle);
+  border: 1px solid transparent;
+  border-left: 3px solid transparent;
+  border-radius: var(--radius);
+  color: var(--text-primary);
+  text-align: left;
+  font-size: 0.9rem;
+  line-height: 1.4;
+  transition: background 0.15s ease, border-color 0.15s ease;
+}
+
+.option:hover:not(:disabled) {
+  background: var(--option-hover);
+  border-left-color: var(--accent-primary);
+}
+
+.option:disabled {
+  cursor: default;
+}
+
+.option.selected {
+  border-left-color: var(--accent-primary);
+  background: var(--option-hover);
+}
+
+.letter {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 1.4rem;
+  height: 1.4rem;
+  font-size: 0.7rem;
+  font-weight: 500;
+  color: var(--text-muted);
+  flex-shrink: 0;
+  margin-top: 0.05rem;
+  font-family: var(--font-body);
+  letter-spacing: 0.02em;
+}
+
+.option.selected .letter {
+  color: var(--accent-primary);
+}
+
+.text {
+  font-family: var(--font-mono);
+  font-size: 0.88rem;
+  letter-spacing: 0.02em;
+  color: var(--text-primary);
+}

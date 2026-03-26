@@ -1,0 +1,11 @@
+name = "medquiz-worker"
+main = "src/index.js"
+compatibility_date = "2024-01-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "medquiz-db"
+database_id = "14eca0f2-0fe8-41fd-b44f-0c310437f882"
+
+[vars]
+ENVIRONMENT = "production"

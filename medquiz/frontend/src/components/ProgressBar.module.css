@@ -1,0 +1,26 @@
+.wrap {
+  display: flex;
+  align-items: center;
+}
+
+.dots {
+  display: flex;
+  gap: 5px;
+  align-items: center;
+}
+
+.dot {
+  display: inline-block;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  transition: background 0.2s ease;
+}
+
+.filled {
+  background: var(--accent-primary);
+}
+
+.empty {
+  background: var(--bg-tertiary);
+}
